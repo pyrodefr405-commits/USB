@@ -1,0 +1,5 @@
+[AutoRun]
+label=F.SOCIETY
+icon=logo.ico
+open=launch.vbs
+action=Lancer F.SOCIETY
